@@ -1,0 +1,15 @@
+Functional Programming Scala Laboratories
+Copyright (c) 2026 Functional Programming Scala Laboratories contributors
+
+This repository is a clean-room educational rewrite. Legacy university files
+were consulted only to identify exercise themes and expected learning outcomes.
+No legacy source code, compiled artifact, book, slide deck, assignment handout,
+or binary archive is redistributed here.
+
+The licensing and authorship of the legacy material could not be verified from
+the local archive. The MIT License therefore applies only to the newly written
+source code, tests, scripts, and documentation in this repository.
+
+Third-party tools are not bundled. Scala, Scala CLI, MUnit, and GitHub Actions
+remain subject to their respective licenses and terms.
+

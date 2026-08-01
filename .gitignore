@@ -1,0 +1,25 @@
+.scala-build/
+.bsp/
+.metals/
+.idea/
+.vscode/
+target/
+out/
+
+*.class
+*.jar
+*.log
+
+# The clean-room repository intentionally excludes archived course material.
+*.pdf
+*.ppt
+*.pptx
+*.doc
+*.docx
+*.zip
+*.rar
+*.7z
+
+.DS_Store
+Thumbs.db
+
