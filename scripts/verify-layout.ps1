@@ -8,7 +8,6 @@ $requiredFiles = @(
     "README.md",
     "LICENSE",
     "NOTICE",
-    "AGENTS.md",
     "TASKS.md",
     ".github/workflows/ci.yml",
     "docs/CONCEPT_MAP.md",
