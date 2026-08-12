@@ -1,5 +1,5 @@
 Functional Programming Scala Laboratories
-Copyright (c) 2026 Functional Programming Scala Laboratories contributors
+Copyright (c) 2026 Alimuzzaman Farhan Bhuiyan
 
 This repository is a clean-room educational rewrite. Legacy university files
 were consulted only to identify exercise themes and expected learning outcomes.
@@ -12,4 +12,3 @@ source code, tests, scripts, and documentation in this repository.
 
 Third-party tools are not bundled. Scala, Scala CLI, MUnit, and GitHub Actions
 remain subject to their respective licenses and terms.
-
