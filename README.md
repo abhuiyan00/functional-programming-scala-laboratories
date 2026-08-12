@@ -10,6 +10,8 @@ choice follows the official [Scala 3.3.8 LTS announcement](https://scala-lang.or
 the test setup follows the [Scala CLI testing guide](https://scala-cli.virtuslab.org/docs/commands/test/)
 with the current [published MUnit artifact](https://repo1.maven.org/maven2/org/scalameta/munit_3/1.3.4/).
 
+![The seven modules drawn as stations on one transit line: Recursion, FunctionalList, ImmutableCollections and Expr along the top, curving back through Tree and TeamMember to terminate at DeterministicConcurrency, each station labelled with what its module demonstrates](docs/visual-guide.svg)
+
 ## Guided tour
 
 | Stop | Module | What it demonstrates |
@@ -57,14 +59,10 @@ On Windows PowerShell, verify the exact project pins and installed commands firs
 The GitHub Actions workflow runs the layout check, compile, tests, and the demo
 on a clean Java 21 runner.
 
-## Why this is a rewrite
+## Clean-room provenance and scope
 
-The source archive contains repeated downloads, compiled build output, partial
-solutions, Scala 2-era application patterns, unchecked casts, and actor examples
-whose correctness depends on sleeps and console timing. Copying that archive
-would preserve ambiguity rather than demonstrate engineering judgment.
-
-This repository retains only the reusable learning goals:
+This repository is a clean-room implementation of reusable functional-programming
+learning goals:
 
 - recursion and tail-recursion;
 - algebraic data types and exhaustive pattern matching;
@@ -72,9 +70,9 @@ This repository retains only the reusable learning goals:
 - explicit error handling and validation;
 - deterministic concurrency boundaries.
 
-Every implementation and test here was written anew. See
+Every implementation and test here was written for this repository. See
 [`docs/CLEAN_ROOM_PROVENANCE.md`](docs/CLEAN_ROOM_PROVENANCE.md) for the audit
-boundary and exclusions.
+boundary, source-material exclusions, and retained learning themes.
 
 ## Repository map
 
@@ -101,7 +99,20 @@ boundary and exclusions.
   execution contexts.
 - Archived books, slides, binaries, and unverifiable legacy source are excluded.
 
-## License and provenance
+## Technology
 
-New work is MIT-licensed. The license does not claim rights over the legacy
-archive used to identify exercise themes; see [`NOTICE`](NOTICE).
+- **Scala 3** — `src/main/scala/fplab/` uses algebraic data types, immutable collections, and `Either` result values to make recursion and validation rules explicit.
+- **Scala CLI** — the directives in `project.scala` pin the language, Java target, compiler options, and test configuration in the repository itself.
+- **Scala standard library** — `Concurrency.scala` uses its futures and execution-context APIs while returning results in input order.
+- **MUnit** — `src/test/scala/fplab/` provides deterministic suites for each laboratory module.
+
+## Skills demonstrated
+
+- Modelling domain outcomes with algebraic data types and explicit failure values.
+- Building recursive collections and tree transformations from structural definitions.
+- Preserving deterministic result ordering across concurrent work.
+- Keeping an executable functional-programming laboratory dependency-light and reproducible.
+
+## License
+
+MIT ([`LICENSE`](LICENSE)); the clean-room and third-party-tool boundaries are in [`NOTICE`](NOTICE).
